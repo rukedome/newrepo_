@@ -109,3 +109,11 @@ body.dark-mode {
 body.dark-mode h1 {
     color: #c57b61;
 }
+
+body.dark-mode h2 {
+    color: #32944f;
+}
+
+body.dark-mode h3 {
+    color: #3a4995;
+}
